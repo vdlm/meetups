@@ -41,6 +41,9 @@ If you want to attend this meetup, sign up at our [Meetup page](https://www.meet
 | Date | #  | Speaker | Topic | Slides | Details                         |
 | ---- | -- | ------- | ----- | ------ |---------------------------------|
 |      |    |         |       |        |                                 |
+| 2026-11-25 |  77 | VDLM  | Intro / Annoucements | [pdf](<./Meetups/Meetup_77/2026-11-25 77th VDLM.pdf>) | [details](./Meetups/Meetup_77/) |
+| 2026-11-25 |  77 | Lydia Abady, Sebastian Ratzenböck | Land Cover Synthesis and ControlNet-Guided Diffusion for Earth Observation Images | [pdf](<./Meetups/Meetup_77/vdlm_Nov-2026_another_earth.pdf>) | [details](./Meetups/Meetup_77/) |
+| 2026-11-25 |  77 | Jakob Reiter | Inside TED AI |  | [details](./Meetups/Meetup_77/) |
 | 2026-10-21 |  76 | VDLM  | Intro / Annoucements | [pdf](<./Meetups/Meetup_76/2026-10-21 76th VDLM.pdf>) | [details](./Meetups/Meetup_76/) |
 | 2026-10-21 |  76 | Ionut-Vlad Modoranu | MatryoshkaLoRA: Hierarchical Low-Rank Representations for LLM Fine-Tuning | [pdf](<./Meetups/Meetup_76/VDLM-21oct2026-MatryoshkaLoRA.pdf>) | [details](./Meetups/Meetup_76/) |
 | 2026-10-21 |  76 | Benjamin Strasser, Jacob Palecek | On Agent Harnesses and Finding New Abstractions | [pdf](<./Meetups/Meetup_76/Agent-harnesses.pdf>) | [details](./Meetups/Meetup_76/) |
